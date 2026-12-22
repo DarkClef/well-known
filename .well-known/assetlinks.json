@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.darkclef.twa",
+        "sha256_cert_fingerprints": ["7E:5F:7A:5A:96:DD:87:30:AD:A0:BD:A1:32:C4:B7:11:D3:BB:77:85:5F:27:CD:DD:CC:DA:A1:70:9B:4A:6C:D5"]
+      }
+    }]
